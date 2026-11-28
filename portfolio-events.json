@@ -1,6 +1,21 @@
 {
   "events": [
     {
+      "amountPerShare": 2.24977,
+      "companyName": "Joint Stock Company Kaspi.kz American Depository Shares",
+      "currency": "USD",
+      "eventDate": "2026-11-28",
+      "exDate": "2026-12-10",
+      "fiscalPeriod": null,
+      "id": "us-dividend-KSPI-2026-11-28",
+      "market": "US",
+      "paymentDate": "2026-11-28",
+      "recordDate": "2026-12-10",
+      "source": "Nasdaq Calendar",
+      "symbol": "KSPI",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": 0.000237,
       "companyName": "ENECO ENERGY LIMITED",
       "currency": "SGD",
@@ -407,6 +422,21 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "ANAVEX LIFE SCIENCES CORPORATION",
+      "currency": "USD",
+      "eventDate": "2026-12-01",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-AVXL-2026-12-01",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "AVXL",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "BHP GROUP LIMITED",
       "currency": "USD",
       "eventDate": "2026-12-01",
@@ -587,6 +617,21 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "JIAYIN GROUP INCORPORATED",
+      "currency": "USD",
+      "eventDate": "2026-12-01",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-JFIN-2026-12-01",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "JFIN",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "MONGODB INCORPORATED",
       "currency": "USD",
       "eventDate": "2026-12-01",
@@ -692,6 +737,21 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "PERFORMANCE SHIPPING INCORPORATED",
+      "currency": "USD",
+      "eventDate": "2026-12-01",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-PSHG-2026-12-01",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "PSHG",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "RGC RESOURCES INCORPORATED",
       "currency": "USD",
       "eventDate": "2026-12-01",
@@ -748,6 +808,21 @@
       "recordDate": null,
       "source": "Alpha Vantage",
       "symbol": "VSTS",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "YIREN DIGITAL LIMITED",
+      "currency": "USD",
+      "eventDate": "2026-12-01",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-YRD-2026-12-01",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "YRD",
       "type": "earnings"
     },
     {
@@ -1622,6 +1697,36 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "BURNING ROCK BIOTECH LIMITED",
+      "currency": "USD",
+      "eventDate": "2026-12-03",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-BNR-2026-12-03",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "BNR",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "BLAIZE HOLDINGS INCORPORATED",
+      "currency": "USD",
+      "eventDate": "2026-12-03",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-BZAI-2026-12-03",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "BZAI",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "CALERES INCORPORATED",
       "currency": "USD",
       "eventDate": "2026-12-03",
@@ -1772,6 +1877,21 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "DOUYU INTERNATIONAL HOLDINGS LIMITED",
+      "currency": "USD",
+      "eventDate": "2026-12-03",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-DOYU-2026-12-03",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "DOYU",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "DSC HOLDINGS LIMITED",
       "currency": "USD",
       "eventDate": "2026-12-03",
@@ -1783,6 +1903,21 @@
       "recordDate": null,
       "source": "Alpha Vantage",
       "symbol": "DSC",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "DATASEA INTELLIGENT TECHNOLOGY LIMITED",
+      "currency": "USD",
+      "eventDate": "2026-12-03",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-DTSS-2026-12-03",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "DTSS",
       "type": "earnings"
     },
     {
@@ -1862,6 +1997,21 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "HUB GROUP INCORPORATED",
+      "currency": "USD",
+      "eventDate": "2026-12-03",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-HUBG-2026-12-03",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "HUBG",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "HUCKLEBERRY.AI INCORPORATED",
       "currency": "USD",
       "eventDate": "2026-12-03",
@@ -1873,6 +2023,21 @@
       "recordDate": null,
       "source": "Alpha Vantage",
       "symbol": "HUCK",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "INTCHAINS GROUP LIMITED",
+      "currency": "USD",
+      "eventDate": "2026-12-03",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-ICG-2026-12-03",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "ICG",
       "type": "earnings"
     },
     {
@@ -1903,6 +2068,21 @@
       "recordDate": null,
       "source": "Alpha Vantage",
       "symbol": "IOT",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "IT TECH PACKAGING INCORPORATED",
+      "currency": "USD",
+      "eventDate": "2026-12-03",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-ITP-2026-12-03",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "ITP",
       "type": "earnings"
     },
     {
@@ -1967,6 +2147,21 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "MESA ROYALTY TRUST",
+      "currency": "USD",
+      "eventDate": "2026-12-03",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-MTR-2026-12-03",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "MTR",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "UIPATH INCORPORATED",
       "currency": "USD",
       "eventDate": "2026-12-03",
@@ -1997,6 +2192,21 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "PERMROCK ROYALTY TRUST",
+      "currency": "USD",
+      "eventDate": "2026-12-03",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-PRT-2026-12-03",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "PRT",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "PVH CORPORATION",
       "currency": "USD",
       "eventDate": "2026-12-03",
@@ -2008,6 +2218,36 @@
       "recordDate": null,
       "source": "Alpha Vantage",
       "symbol": "PVH",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "ACHIEVE LIFE SCIENCES INCORPORATED",
+      "currency": "USD",
+      "eventDate": "2026-12-03",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-QUIT-2026-12-03",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "QUIT",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "ROBIN ENERGY LIMITED",
+      "currency": "USD",
+      "eventDate": "2026-12-03",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-RBNE-2026-12-03",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "RBNE",
       "type": "earnings"
     },
     {
@@ -2072,6 +2312,36 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "SPORTS ENTERTAINMENT GAMING GLOBAL CORPORATION",
+      "currency": "USD",
+      "eventDate": "2026-12-03",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-SEGG-2026-12-03",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "SEGG",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "SHUTTLE PHARMACEUTICALS HOLDINGS INCORPORATED",
+      "currency": "USD",
+      "eventDate": "2026-12-03",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-SHPH-2026-12-03",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "SHPH",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "SPORTSMAN'S WAREHOUSE HOLDINGS INCORPORATED",
       "currency": "USD",
       "eventDate": "2026-12-03",
@@ -2113,6 +2383,21 @@
       "recordDate": null,
       "source": "Alpha Vantage",
       "symbol": "TD",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "TECHPRECISION CORPORATION",
+      "currency": "USD",
+      "eventDate": "2026-12-03",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-TPCS-2026-12-03",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "TPCS",
       "type": "earnings"
     },
     {
@@ -8971,5 +9256,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-11-28T00:46:35.388823+00:00"
+  "updated_at": "2026-11-28T14:40:39.510302+00:00"
 }
