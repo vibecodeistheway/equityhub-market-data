@@ -16,6 +16,21 @@
       "type": "dividend"
     },
     {
+      "amountPerShare": 2.24977,
+      "companyName": "Joint Stock Company Kaspi.kz American Depository Shares",
+      "currency": "USD",
+      "eventDate": "2026-11-29",
+      "exDate": "2026-12-10",
+      "fiscalPeriod": null,
+      "id": "us-dividend-KSPI-2026-11-29",
+      "market": "US",
+      "paymentDate": "2026-11-29",
+      "recordDate": "2026-12-10",
+      "source": "Nasdaq Calendar",
+      "symbol": "KSPI",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": 0.1,
       "companyName": "POWERMATIC DATA SYSTEMS LTD",
       "currency": "SGD",
@@ -9226,5 +9241,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-11-29T14:40:54.896835+00:00"
+  "updated_at": "2026-11-29T23:26:10.248251+00:00"
 }
