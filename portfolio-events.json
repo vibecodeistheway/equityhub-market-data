@@ -1,21 +1,6 @@
 {
   "events": [
     {
-      "amountPerShare": 2.24977,
-      "companyName": "Joint Stock Company Kaspi.kz American Depository Shares",
-      "currency": "USD",
-      "eventDate": "2026-11-28",
-      "exDate": "2026-12-10",
-      "fiscalPeriod": null,
-      "id": "us-dividend-KSPI-2026-11-28",
-      "market": "US",
-      "paymentDate": "2026-11-28",
-      "recordDate": "2026-12-10",
-      "source": "Nasdaq Calendar",
-      "symbol": "KSPI",
-      "type": "dividend"
-    },
-    {
       "amountPerShare": 0.000237,
       "companyName": "ENECO ENERGY LIMITED",
       "currency": "SGD",
@@ -29,21 +14,6 @@
       "source": "SGX Corporate Actions",
       "symbol": "R14.SI",
       "type": "dividend"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "HG Metal",
-      "currency": "SGD",
-      "eventDate": "2026-11-29",
-      "exDate": null,
-      "fiscalPeriod": "FY",
-      "id": "sg-earnings-BTG-2026-11-29",
-      "market": "SG",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "InvestingNote",
-      "symbol": "BTG.SI",
-      "type": "earnings"
     },
     {
       "amountPerShare": 0.1,
@@ -9256,5 +9226,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-11-28T23:02:22.964967+00:00"
+  "updated_at": "2026-11-29T04:18:08.005298+00:00"
 }
