@@ -1,36 +1,6 @@
 {
   "events": [
     {
-      "amountPerShare": 0.000237,
-      "companyName": "ENECO ENERGY LIMITED",
-      "currency": "SGD",
-      "eventDate": "2026-11-29",
-      "exDate": "2026-11-16",
-      "fiscalPeriod": null,
-      "id": "sgx-2295211",
-      "market": "SG",
-      "paymentDate": "2026-11-29",
-      "recordDate": "2026-11-17",
-      "source": "SGX Corporate Actions",
-      "symbol": "R14.SI",
-      "type": "dividend"
-    },
-    {
-      "amountPerShare": 2.24977,
-      "companyName": "Joint Stock Company Kaspi.kz American Depository Shares",
-      "currency": "USD",
-      "eventDate": "2026-11-29",
-      "exDate": "2026-12-10",
-      "fiscalPeriod": null,
-      "id": "us-dividend-KSPI-2026-11-29",
-      "market": "US",
-      "paymentDate": "2026-11-29",
-      "recordDate": "2026-12-10",
-      "source": "Nasdaq Calendar",
-      "symbol": "KSPI",
-      "type": "dividend"
-    },
-    {
       "amountPerShare": 0.1,
       "companyName": "POWERMATIC DATA SYSTEMS LTD",
       "currency": "SGD",
@@ -6106,6 +6076,66 @@
       "type": "dividend"
     },
     {
+      "amountPerShare": 0.0053,
+      "companyName": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2026-12-15",
+      "exDate": "2026-12-14",
+      "fiscalPeriod": null,
+      "id": "us-dividend-CHAD-2026-12-15",
+      "market": "US",
+      "paymentDate": "2026-12-15",
+      "recordDate": "2026-12-14",
+      "source": "Nasdaq Calendar",
+      "symbol": "CHAD",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.03,
+      "companyName": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2026-12-15",
+      "exDate": "2026-12-14",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRC-2026-12-15",
+      "market": "US",
+      "paymentDate": "2026-12-15",
+      "recordDate": "2026-12-14",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRC",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.0569,
+      "companyName": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2026-12-15",
+      "exDate": "2026-12-14",
+      "fiscalPeriod": null,
+      "id": "us-dividend-SATS-2026-12-15",
+      "market": "US",
+      "paymentDate": "2026-12-15",
+      "recordDate": "2026-12-14",
+      "source": "Nasdaq Calendar",
+      "symbol": "SATS",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.0502,
+      "companyName": "Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2026-12-15",
+      "exDate": "2026-12-14",
+      "fiscalPeriod": null,
+      "id": "us-dividend-SATA-2026-12-15",
+      "market": "US",
+      "paymentDate": "2026-12-15",
+      "recordDate": "2026-12-14",
+      "source": "Nasdaq Calendar",
+      "symbol": "SATA",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": 0.0185,
       "companyName": "GP INDUSTRIES LIMITED",
       "currency": "SGD",
@@ -8086,6 +8116,36 @@
       "type": "dividend"
     },
     {
+      "amountPerShare": 0.31,
+      "companyName": "SLR Investment Corp. Common Stock",
+      "currency": "USD",
+      "eventDate": "2026-12-28",
+      "exDate": "2026-12-14",
+      "fiscalPeriod": null,
+      "id": "us-dividend-SLRC-2026-12-28",
+      "market": "US",
+      "paymentDate": "2026-12-28",
+      "recordDate": "2026-12-14",
+      "source": "Nasdaq Calendar",
+      "symbol": "SLRC",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.0075,
+      "companyName": "U.S. Global Investors, Inc. Class A Common Stock",
+      "currency": "USD",
+      "eventDate": "2026-12-28",
+      "exDate": "2026-12-14",
+      "fiscalPeriod": null,
+      "id": "us-dividend-GROW-2026-12-28",
+      "market": "US",
+      "paymentDate": "2026-12-28",
+      "recordDate": "2026-12-14",
+      "source": "Nasdaq Calendar",
+      "symbol": "GROW",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": 0.12,
       "companyName": "ISHARES USD ASIA HY BOND ETF",
       "currency": "USD",
@@ -8176,6 +8236,66 @@
       "type": "dividend"
     },
     {
+      "amountPerShare": null,
+      "companyName": "DOGNESS (INTERNATIONAL) CORPORATION",
+      "currency": "USD",
+      "eventDate": "2026-12-30",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-DOGZ-2026-12-30",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "DOGZ",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "NORTH EUROPEAN OIL ROYALITY TRUST",
+      "currency": "USD",
+      "eventDate": "2026-12-30",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-NRT-2026-12-30",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "NRT",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "RECON TECHNOLOGY LIMITED",
+      "currency": "USD",
+      "eventDate": "2026-12-30",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-RCON-2026-12-30",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "RCON",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "TAYLOR DEVICES INCORPORATED",
+      "currency": "USD",
+      "eventDate": "2026-12-30",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-TAYD-2026-12-30",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "TAYD",
+      "type": "earnings"
+    },
+    {
       "amountPerShare": 0.61,
       "companyName": "Jack Henry & Associates, Inc. Common Stock",
       "currency": "USD",
@@ -8203,6 +8323,21 @@
       "recordDate": "2026-12-11",
       "source": "Nasdaq Calendar",
       "symbol": "CME",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.33,
+      "companyName": "Golub Capital BDC, Inc. Common Stock",
+      "currency": "USD",
+      "eventDate": "2026-12-30",
+      "exDate": "2026-12-14",
+      "fiscalPeriod": null,
+      "id": "us-dividend-GBDC-2026-12-30",
+      "market": "US",
+      "paymentDate": "2026-12-30",
+      "recordDate": "2026-12-14",
+      "source": "Nasdaq Calendar",
+      "symbol": "GBDC",
       "type": "dividend"
     },
     {
@@ -8401,6 +8536,21 @@
       "type": "dividend"
     },
     {
+      "amountPerShare": 0.5,
+      "companyName": "C&F Financial Corporation Common Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-01",
+      "exDate": "2026-12-14",
+      "fiscalPeriod": null,
+      "id": "us-dividend-CFFI-2027-01-01",
+      "market": "US",
+      "paymentDate": "2027-01-01",
+      "recordDate": "2026-12-14",
+      "source": "Nasdaq Calendar",
+      "symbol": "CFFI",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": 0.4,
       "companyName": "TrustCo Bank Corp NY Common Stock",
       "currency": "USD",
@@ -8506,6 +8656,36 @@
       "type": "dividend"
     },
     {
+      "amountPerShare": 0.22,
+      "companyName": "First Financial Bankshares, Inc. Common Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-04",
+      "exDate": "2026-12-14",
+      "fiscalPeriod": null,
+      "id": "us-dividend-FFIN-2027-01-04",
+      "market": "US",
+      "paymentDate": "2027-01-04",
+      "recordDate": "2026-12-14",
+      "source": "Nasdaq Calendar",
+      "symbol": "FFIN",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.17,
+      "companyName": "NAPCO Security Technologies, Inc. Common Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-04",
+      "exDate": "2026-12-14",
+      "fiscalPeriod": null,
+      "id": "us-dividend-NSSC-2027-01-04",
+      "market": "US",
+      "paymentDate": "2027-01-04",
+      "recordDate": "2026-12-14",
+      "source": "Nasdaq Calendar",
+      "symbol": "NSSC",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": 0.64,
       "companyName": "C.H. Robinson Worldwide, Inc. Common Stock",
       "currency": "USD",
@@ -8548,6 +8728,21 @@
       "recordDate": "2026-12-04",
       "source": "Nasdaq Calendar",
       "symbol": "KMB",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.8,
+      "companyName": "Regency Centers Corporation Common Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-05",
+      "exDate": "2026-12-14",
+      "fiscalPeriod": null,
+      "id": "us-dividend-REG-2027-01-05",
+      "market": "US",
+      "paymentDate": "2027-01-05",
+      "recordDate": "2026-12-14",
+      "source": "Nasdaq Calendar",
+      "symbol": "REG",
       "type": "dividend"
     },
     {
@@ -9241,5 +9436,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-11-29T23:26:10.248251+00:00"
+  "updated_at": "2026-11-30T04:51:16.009839+00:00"
 }
