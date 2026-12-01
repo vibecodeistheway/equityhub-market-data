@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-30T17:37:31+00:00",
+  "updated_at": "2026-12-01T07:59:38+00:00",
   "fear_greed": {
-    "score": 31.1714285714286,
+    "score": 29.0571428571429,
     "rating": "fear",
-    "previous_close": 24.8857142857143,
-    "previous_1_week": 14.8805860805861,
+    "previous_close": 29.0857142857143,
+    "previous_1_week": 10.9613019891501,
     "previous_1_month": 26.3193277310924,
-    "previous_1_year": 21.771428571428572
+    "previous_1_year": 22.085714285714285
   },
   "taiwan_exports_yoy": 58.92,
   "taiwan_ict_exports_yoy": 68.06,
