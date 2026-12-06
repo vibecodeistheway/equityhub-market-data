@@ -6391,6 +6391,51 @@
       "type": "dividend"
     },
     {
+      "amountPerShare": null,
+      "companyName": "AAR CORPORATION",
+      "currency": "USD",
+      "eventDate": "2027-01-05",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-AIR-2027-01-05",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "AIR",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "ANGIODYNAMICS INCORPORATED",
+      "currency": "USD",
+      "eventDate": "2027-01-05",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-ANGO-2027-01-05",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "ANGO",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "PENGUIN SOLUTIONS INCORPORATED",
+      "currency": "USD",
+      "eventDate": "2027-01-05",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-PENG-2027-01-05",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "PENG",
+      "type": "earnings"
+    },
+    {
       "amountPerShare": 0.8,
       "companyName": "Regency Centers Corporation Common Stock",
       "currency": "USD",
@@ -7276,5 +7321,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-05T23:33:39.480197+00:00"
+  "updated_at": "2026-12-06T04:37:24.336294+00:00"
 }
