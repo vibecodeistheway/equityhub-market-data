@@ -1,6 +1,21 @@
 {
   "events": [
     {
+      "amountPerShare": 2.24977,
+      "companyName": "Joint Stock Company Kaspi.kz American Depository Shares",
+      "currency": "USD",
+      "eventDate": "2026-12-06",
+      "exDate": "2026-12-10",
+      "fiscalPeriod": null,
+      "id": "us-dividend-KSPI-2026-12-06",
+      "market": "US",
+      "paymentDate": "2026-12-06",
+      "recordDate": "2026-12-10",
+      "source": "Nasdaq Calendar",
+      "symbol": "KSPI",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": 0.05,
       "companyName": "SINGAPORE TECH ENGINEERING LTD",
       "currency": "SGD",
@@ -7321,5 +7336,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-06T04:37:24.336294+00:00"
+  "updated_at": "2026-12-06T14:48:26.981759+00:00"
 }
