@@ -166,6 +166,21 @@
       "type": "earnings"
     },
     {
+      "amountPerShare": 2.24977,
+      "companyName": "Joint Stock Company Kaspi.kz American Depository Shares",
+      "currency": "USD",
+      "eventDate": "2026-12-07",
+      "exDate": "2026-12-10",
+      "fiscalPeriod": null,
+      "id": "us-dividend-KSPI-2026-12-07",
+      "market": "US",
+      "paymentDate": "2026-12-07",
+      "recordDate": "2026-12-10",
+      "source": "Nasdaq Calendar",
+      "symbol": "KSPI",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": null,
       "companyName": "AIMEI HEALTH TECHNOLOGY COMPANY LIMITED",
       "currency": "USD",
@@ -7201,5 +7216,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-07T04:56:12.614073+00:00"
+  "updated_at": "2026-12-07T17:44:41.321538+00:00"
 }
