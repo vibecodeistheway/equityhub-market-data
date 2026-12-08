@@ -676,6 +676,21 @@
       "type": "earnings"
     },
     {
+      "amountPerShare": 2.24977,
+      "companyName": "Joint Stock Company Kaspi.kz American Depository Shares",
+      "currency": "USD",
+      "eventDate": "2026-12-08",
+      "exDate": "2026-12-10",
+      "fiscalPeriod": null,
+      "id": "us-dividend-KSPI-2026-12-08",
+      "market": "US",
+      "paymentDate": "2026-12-08",
+      "recordDate": "2026-12-10",
+      "source": "Nasdaq Calendar",
+      "symbol": "KSPI",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": null,
       "companyName": "ATA CREATIVITY GLOBAL",
       "currency": "USD",
@@ -808,21 +823,6 @@
       "recordDate": null,
       "source": "Alpha Vantage",
       "symbol": "CAAS",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "CLEAN ENERGY TECHNOLOGIES INCORPORATED",
-      "currency": "USD",
-      "eventDate": "2026-12-09",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-CETY-2026-12-09",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "CETY",
       "type": "earnings"
     },
     {
@@ -992,6 +992,21 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "HENNESSY ADVISORS INCORPORATED",
+      "currency": "USD",
+      "eventDate": "2026-12-09",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-HNNA-2026-12-09",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "HNNA",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "JACK IN THE BOX INCORPORATED",
       "currency": "USD",
       "eventDate": "2026-12-09",
@@ -1022,6 +1037,21 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "KENON HOLDINGS LIMITED",
+      "currency": "USD",
+      "eventDate": "2026-12-09",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-KEN-2026-12-09",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "KEN",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "KEWAUNEE SCIENTIFIC CORPORATION",
       "currency": "USD",
       "eventDate": "2026-12-09",
@@ -1037,17 +1067,17 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "LIGHTINTHEBOX HOLDING COMPANY LIMITED",
+      "companyName": "METHODE ELECTRONICS INCORPORATED",
       "currency": "USD",
       "eventDate": "2026-12-09",
       "exDate": null,
       "fiscalPeriod": null,
-      "id": "us-earnings-LITB-2026-12-09",
+      "id": "us-earnings-MEI-2026-12-09",
       "market": "US",
       "paymentDate": null,
       "recordDate": null,
       "source": "Alpha Vantage",
-      "symbol": "LITB",
+      "symbol": "MEI",
       "type": "earnings"
     },
     {
@@ -1258,6 +1288,21 @@
       "recordDate": null,
       "source": "Alpha Vantage",
       "symbol": "VRSA",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "YUANBAO INCORPORATED",
+      "currency": "USD",
+      "eventDate": "2026-12-09",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-YB-2026-12-09",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "YB",
       "type": "earnings"
     },
     {
@@ -1637,6 +1682,21 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "LIGHTINTHEBOX HOLDING COMPANY LIMITED",
+      "currency": "USD",
+      "eventDate": "2026-12-10",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-LITB-2026-12-10",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "LITB",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "LIVE VENTURES INCORPORATED",
       "currency": "USD",
       "eventDate": "2026-12-10",
@@ -1997,6 +2057,36 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "ATLANTIC AMERICAN CORPORATION",
+      "currency": "USD",
+      "eventDate": "2026-12-11",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-AAME-2026-12-11",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "AAME",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "AMERICAN RESOURCES CORPORATION",
+      "currency": "USD",
+      "eventDate": "2026-12-11",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-AREC-2026-12-11",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "AREC",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "AMREP CORPORATION",
       "currency": "USD",
       "eventDate": "2026-12-11",
@@ -2012,6 +2102,21 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "CELULARITY INCORPORATED",
+      "currency": "USD",
+      "eventDate": "2026-12-11",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-CELU-2026-12-11",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "CELU",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "EDESA BIOTECH INCORPORATED",
       "currency": "USD",
       "eventDate": "2026-12-11",
@@ -2023,6 +2128,21 @@
       "recordDate": null,
       "source": "Alpha Vantage",
       "symbol": "EDSA",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "ENLIVEX LIMITED",
+      "currency": "USD",
+      "eventDate": "2026-12-11",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-ENLV-2026-12-11",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "ENLV",
       "type": "earnings"
     },
     {
@@ -2068,6 +2188,51 @@
       "recordDate": null,
       "source": "Alpha Vantage",
       "symbol": "PFX",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "PERMIANVILLE ROYALTY TRUST",
+      "currency": "USD",
+      "eventDate": "2026-12-11",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-PVL-2026-12-11",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "PVL",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "SCILEX HOLDING COMPANY",
+      "currency": "USD",
+      "eventDate": "2026-12-11",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-SCLX-2026-12-11",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "SCLX",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "SIDUS SPACE INCORPORATED",
+      "currency": "USD",
+      "eventDate": "2026-12-11",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-SIDU-2026-12-11",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "SIDU",
       "type": "earnings"
     },
     {
@@ -2218,21 +2383,6 @@
       "recordDate": null,
       "source": "Alpha Vantage",
       "symbol": "PLAY",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "STAR GROUP, L.P.",
-      "currency": "USD",
-      "eventDate": "2026-12-14",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-SGU-2026-12-14",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "SGU",
       "type": "earnings"
     },
     {
@@ -3148,21 +3298,6 @@
       "recordDate": null,
       "source": "Alpha Vantage",
       "symbol": "BRN",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "CONAGRA BRANDS INCORPORATED",
-      "currency": "USD",
-      "eventDate": "2026-12-18",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-CAG-2026-12-18",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "CAG",
       "type": "earnings"
     },
     {
@@ -4276,6 +4411,21 @@
       "type": "dividend"
     },
     {
+      "amountPerShare": 1.03,
+      "companyName": "SOLV Energy, Inc. Class A Common Stock",
+      "currency": "USD",
+      "eventDate": "2026-12-28",
+      "exDate": "2026-12-18",
+      "fiscalPeriod": null,
+      "id": "us-dividend-MWH-2026-12-28",
+      "market": "US",
+      "paymentDate": "2026-12-28",
+      "recordDate": "2026-12-18",
+      "source": "Nasdaq Calendar",
+      "symbol": "MWH",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": 0.08436,
       "companyName": "Amkor Technology, Inc. Common Stock",
       "currency": "USD",
@@ -4363,6 +4513,51 @@
       "recordDate": "2026-12-18",
       "source": "Nasdaq Calendar",
       "symbol": "FDUS",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 1.4395,
+      "companyName": "Credit Suisse AG Credit Suisse X-Links Crude Oil Shares Covered Call ETN",
+      "currency": "USD",
+      "eventDate": "2026-12-29",
+      "exDate": "2026-12-22",
+      "fiscalPeriod": null,
+      "id": "us-dividend-USOI-2026-12-29",
+      "market": "US",
+      "paymentDate": "2026-12-29",
+      "recordDate": "2026-12-22",
+      "source": "Nasdaq Calendar",
+      "symbol": "USOI",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.696,
+      "companyName": "Credit Suisse X-Links Gold Shares Covered Call ETNs due February 2, 2033",
+      "currency": "USD",
+      "eventDate": "2026-12-29",
+      "exDate": "2026-12-22",
+      "fiscalPeriod": null,
+      "id": "us-dividend-GLDI-2026-12-29",
+      "market": "US",
+      "paymentDate": "2026-12-29",
+      "recordDate": "2026-12-22",
+      "source": "Nasdaq Calendar",
+      "symbol": "GLDI",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.5392,
+      "companyName": "Credit Suisse X-Links Silver Shares Covered Call ETNs due April 21, 2033",
+      "currency": "USD",
+      "eventDate": "2026-12-29",
+      "exDate": "2026-12-22",
+      "fiscalPeriod": null,
+      "id": "us-dividend-SLVO-2026-12-29",
+      "market": "US",
+      "paymentDate": "2026-12-29",
+      "recordDate": "2026-12-22",
+      "source": "Nasdaq Calendar",
+      "symbol": "SLVO",
       "type": "dividend"
     },
     {
@@ -5941,6 +6136,21 @@
       "type": "dividend"
     },
     {
+      "amountPerShare": 0.127604,
+      "companyName": "Popular, Inc. Popular Capital Trust II - 6.125% Cumulative Monthly Income Trust Preferred Securities",
+      "currency": "USD",
+      "eventDate": "2027-01-04",
+      "exDate": "2026-12-15",
+      "fiscalPeriod": null,
+      "id": "us-dividend-BPOPM-2027-01-04",
+      "market": "US",
+      "paymentDate": "2027-01-04",
+      "recordDate": "2026-12-15",
+      "source": "Nasdaq Calendar",
+      "symbol": "BPOPM",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": 0.215,
       "companyName": "Simmons First National Corporation Class A Common Stock",
       "currency": "USD",
@@ -6227,6 +6437,21 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "CONAGRA BRANDS INCORPORATED",
+      "currency": "USD",
+      "eventDate": "2027-01-06",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-CAG-2027-01-06",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "CAG",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "CAL-MAINE FOODS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-06",
@@ -6421,6 +6646,21 @@
       "type": "earnings"
     },
     {
+      "amountPerShare": 0.34,
+      "companyName": "Omega Flex, Inc. Common Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-06",
+      "exDate": "2026-12-18",
+      "fiscalPeriod": null,
+      "id": "us-dividend-OFLX-2027-01-06",
+      "market": "US",
+      "paymentDate": "2027-01-06",
+      "recordDate": "2026-12-18",
+      "source": "Nasdaq Calendar",
+      "symbol": "OFLX",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": 0.25,
       "companyName": "WhiteHorse Finance, Inc. Common Stock",
       "currency": "USD",
@@ -6568,6 +6808,21 @@
       "recordDate": "2026-12-14",
       "source": "Nasdaq Calendar",
       "symbol": "FORTY",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.025,
+      "companyName": "Virco Manufacturing Corporation Common Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-08",
+      "exDate": "2026-12-18",
+      "fiscalPeriod": null,
+      "id": "us-dividend-VIRC-2027-01-08",
+      "market": "US",
+      "paymentDate": "2027-01-08",
+      "recordDate": "2026-12-18",
+      "source": "Nasdaq Calendar",
+      "symbol": "VIRC",
       "type": "dividend"
     },
     {
@@ -7021,5 +7276,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-08T05:51:42.320653+00:00"
+  "updated_at": "2026-12-08T17:21:00.285249+00:00"
 }
