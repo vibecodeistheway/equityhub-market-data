@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-09T02:58:13+00:00",
+  "updated_at": "2026-12-09T19:32:28+00:00",
   "fear_greed": {
-    "score": 30.6857142857143,
+    "score": 27.8285714285714,
     "rating": "fear",
-    "previous_close": 31.9714285714286,
-    "previous_1_week": 32.4571428571429,
-    "previous_1_month": 24.3531746031746,
-    "previous_1_year": 40.77142857142858
+    "previous_close": 30.6857142857143,
+    "previous_1_week": 43.2,
+    "previous_1_month": 31.5142857142857,
+    "previous_1_year": 40.94285714285714
   },
-  "taiwan_exports_yoy": 58.92,
-  "taiwan_ict_exports_yoy": 68.06,
+  "taiwan_exports_yoy": 44.8,
+  "taiwan_ict_exports_yoy": 50.63,
   "taiwan_exports_history": [
     {
       "d": "2016-01-01",
@@ -530,6 +530,10 @@
     {
       "d": "2026-10-01",
       "v": 58.92
+    },
+    {
+      "d": "2026-11-01",
+      "v": 44.8
     }
   ],
   "taiwan_ict_exports_history": [
@@ -1052,6 +1056,10 @@
     {
       "d": "2026-10-01",
       "v": 68.06
+    },
+    {
+      "d": "2026-11-01",
+      "v": 50.63
     }
   ],
   "taiwan_exports_value_history": [
@@ -1622,6 +1630,10 @@
     {
       "d": "2026-10-01",
       "v": 96760.2
+    },
+    {
+      "d": "2026-11-01",
+      "v": 92731.9
     }
   ],
   "us_approval_rating": 36.2,
