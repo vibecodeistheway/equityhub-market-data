@@ -1,8 +1,9 @@
 {
-  "updated_at": "2026-12-10T11:50:08+00:00",
+  "updated_at": "2026-12-11T01:14:02+00:00",
+  "inflation_yoy": 3.68,
   "fear_greed": {
-    "score": 28.8285714285714,
-    "rating": "fear",
+    "score": 24.1142857142857,
+    "rating": "extreme fear",
     "previous_close": 28.8285714285714,
     "previous_1_week": 41.9428571428571,
     "previous_1_month": 37.3714285714286,
@@ -1994,8 +1995,6 @@
   "errors": [
     "shiller_pe: <urlopen error [Errno 111] Connection refused>",
     "us_gdp_trillions: <urlopen error [Errno 111] Connection refused>",
-    "inflation_yoy (BLS): could not convert string to float: '-'",
-    "inflation_yoy (multpl fallback): <urlopen error [Errno 111] Connection refused>",
     "shiller_pe_history: <urlopen error [Errno 111] Connection refused>",
     "inflation_history: <urlopen error [Errno 111] Connection refused>",
     "us_gdp_history: <urlopen error [Errno 111] Connection refused>",
