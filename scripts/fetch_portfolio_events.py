@@ -345,7 +345,7 @@ def us_earnings_events() -> list[dict[str, Any]]:
     events: list[dict[str, Any]] = []
     today = datetime.now(timezone.utc).date()
     today_str = today.isoformat()
-    max_date_str = (today + timedelta(days=30)).isoformat()
+    max_date_str = (today + timedelta(days=90)).isoformat()
     
     url = "https://www.alphavantage.co/query?function=EARNINGS_CALENDAR&horizon=3month&apikey=demo"
     sys.stderr.write(f"Fetching US earnings calendar from: {url}\n")
@@ -358,13 +358,13 @@ def us_earnings_events() -> list[dict[str, Any]]:
             if not symbol or not report_date:
                 continue
                 
-            # Filter for next 30 days
+            # Filter for next 90 days (US earnings cluster late Jan/Apr/Jul/Oct)
             if today_str <= report_date <= max_date_str:
                 name = row.get("name", "")
                 
                 # Filter out ETFs
                 name_upper = name.upper()
-                if any(x in name_upper for x in ["ETF", "INDEX", "SPDR", "ISHARES"]):
+                if re.search(r"\b(ETF|INDEX|SPDR|ISHARES)\b", name_upper):  # whole words: "NETFLIX" contains "ETF"
                     continue
                 if any(x in symbol for x in ["ETF", "SPY", "IVV", "VOO"]):
                     continue
@@ -390,17 +390,17 @@ def us_earnings_events() -> list[dict[str, Any]]:
     return events
 
 def us_dividend_events() -> list[dict[str, Any]]:
-    """Fetch upcoming US stock dividends from Nasdaq calendar API for the next 15 days."""
+    """Fetch upcoming US stock dividends from Nasdaq calendar API for the next 45 days."""
     events: list[dict[str, Any]] = []
     today = datetime.now(timezone.utc).date()
     today_str = today.isoformat()
     
-    # Query Nasdaq day-by-day for the next 15 days
+    # Query Nasdaq day-by-day for the next 45 days
     headers = {
         "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
     }
     
-    for i in range(15):
+    for i in range(45):
         date_str = (today + timedelta(days=i)).isoformat()
         url = f"https://api.nasdaq.com/api/calendar/dividends?date={date_str}"
         try:
@@ -439,7 +439,7 @@ def us_dividend_events() -> list[dict[str, Any]]:
                 
                 # Filter out ETFs
                 name_upper = company_name.upper()
-                if any(x in name_upper for x in ["ETF", "INDEX", "SPDR", "ISHARES"]):
+                if re.search(r"\b(ETF|INDEX|SPDR|ISHARES)\b", name_upper):  # whole words: "NETFLIX" contains "ETF"
                     continue
                 if any(x in symbol for x in ["ETF", "SPY", "IVV", "VOO"]):
                     continue
