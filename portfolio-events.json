@@ -6991,6 +6991,21 @@
       "type": "dividend"
     },
     {
+      "amountPerShare": 0.23,
+      "companyName": "Keurig Dr Pepper Inc. Common Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-15",
+      "exDate": "2027-01-04",
+      "fiscalPeriod": null,
+      "id": "us-dividend-KDP-2027-01-15",
+      "market": "US",
+      "paymentDate": "2027-01-15",
+      "recordDate": "2027-01-04",
+      "source": "Nasdaq Calendar",
+      "symbol": "KDP",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": 1.38,
       "companyName": "Intuit Inc. Common Stock",
       "currency": "USD",
@@ -24121,5 +24136,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-11T01:28:53.227382+00:00"
+  "updated_at": "2026-12-11T04:56:29.918819+00:00"
 }
