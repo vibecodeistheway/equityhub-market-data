@@ -1,21 +1,6 @@
 {
   "events": [
     {
-      "amountPerShare": 0.54628,
-      "companyName": "SS SPDR DJIA ETF TRUST",
-      "currency": "USD",
-      "eventDate": "2026-12-13",
-      "exDate": "2026-11-18",
-      "fiscalPeriod": null,
-      "id": "sgx-2308177",
-      "market": "SG",
-      "paymentDate": "2026-12-13",
-      "recordDate": "2026-11-19",
-      "source": "SGX Corporate Actions",
-      "symbol": "D07.SI",
-      "type": "dividend"
-    },
-    {
       "amountPerShare": null,
       "companyName": "ABIVAX SA",
       "currency": "USD",
@@ -8087,7 +8072,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ADURO CLEAN TECHNOLOGIES INC",
+      "companyName": "ADURO CLEAN TECHNOLOGIES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-21",
       "exDate": null,
@@ -8102,7 +8087,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "BLACKROCK FINANCE INC",
+      "companyName": "BLACKROCK INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-21",
       "exDate": null,
@@ -8117,7 +8102,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "BANK7 CORP",
+      "companyName": "BANK7 CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-21",
       "exDate": null,
@@ -8147,7 +8132,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "GOLDMAN SACHS GROUP INC",
+      "companyName": "THE GOLDMAN SACHS GROUP INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-21",
       "exDate": null,
@@ -8162,7 +8147,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "INSTEEL INDUSTRIES INC",
+      "companyName": "INSTEEL INDUSTRIES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-21",
       "exDate": null,
@@ -8177,7 +8162,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "J.B. HUNT TRANSPORT SERVICES INC",
+      "companyName": "J.B. HUNT TRANSPORT SERVICES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-21",
       "exDate": null,
@@ -8207,7 +8192,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PROLOGIS INC",
+      "companyName": "PROLOGIS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-21",
       "exDate": null,
@@ -8222,22 +8207,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "SURVF",
-      "currency": "USD",
-      "eventDate": "2027-01-21",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-SURVF-2027-01-21",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "SURVF",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "TRX GOLD CORP",
+      "companyName": "TRX GOLD CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-21",
       "exDate": null,
@@ -8252,7 +8222,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "TAIWAN SEMICONDUCTOR MANUFACTURING",
+      "companyName": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LIMITED",
       "currency": "USD",
       "eventDate": "2027-01-21",
       "exDate": null,
@@ -8282,7 +8252,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "WAFD INC",
+      "companyName": "WAFD INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-21",
       "exDate": null,
@@ -20806,6 +20776,21 @@
       "type": "dividend"
     },
     {
+      "amountPerShare": 0.035,
+      "companyName": "Prospect Capital Corporation Common Stock",
+      "currency": "USD",
+      "eventDate": "2027-02-17",
+      "exDate": "2027-01-27",
+      "fiscalPeriod": null,
+      "id": "us-dividend-PSEC-2027-02-17",
+      "market": "US",
+      "paymentDate": "2027-02-17",
+      "recordDate": "2027-01-27",
+      "source": "Nasdaq Calendar",
+      "symbol": "PSEC",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": 0.01,
       "companyName": "COLIWOO HOLDINGS LIMITED",
       "currency": "SGD",
@@ -23941,5 +23926,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-13T07:09:51.284583+00:00"
+  "updated_at": "2026-12-14T02:49:10.922370+00:00"
 }
