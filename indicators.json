@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-14T23:43:38+00:00",
+  "updated_at": "2026-12-15T17:20:26+00:00",
   "inflation_yoy": 3.68,
   "fear_greed": {
-    "score": 23.9428571428571,
+    "score": 23.2571428571429,
     "rating": "extreme fear",
-    "previous_close": 24.4571428571429,
-    "previous_1_week": 31.2857142857143,
+    "previous_close": 23.9428571428571,
+    "previous_1_week": 29.2857142857143,
     "previous_1_month": 37.3714285714286,
-    "previous_1_year": 39.285714285714285
+    "previous_1_year": 49.314285714285724
   },
   "taiwan_exports_yoy": 44.8,
   "taiwan_ict_exports_yoy": 50.63,
