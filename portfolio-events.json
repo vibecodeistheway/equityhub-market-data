@@ -2506,6 +2506,36 @@
       "type": "dividend"
     },
     {
+      "amountPerShare": 0.19,
+      "companyName": "NewtekOne, Inc. Common Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-02",
+      "exDate": "2026-12-24",
+      "fiscalPeriod": null,
+      "id": "us-dividend-NEWT-2027-01-02",
+      "market": "US",
+      "paymentDate": "2027-01-02",
+      "recordDate": "2026-12-24",
+      "source": "Nasdaq Calendar",
+      "symbol": "NEWT",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.53125,
+      "companyName": "NewtekOne, Inc. Depositary Shares, Non-Cumulative Perpetual Preferred Stock, Series B",
+      "currency": "USD",
+      "eventDate": "2027-01-02",
+      "exDate": "2026-12-24",
+      "fiscalPeriod": null,
+      "id": "us-dividend-NEWTP-2027-01-02",
+      "market": "US",
+      "paymentDate": "2027-01-02",
+      "recordDate": "2026-12-24",
+      "source": "Nasdaq Calendar",
+      "symbol": "NEWTP",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": null,
       "companyName": "CEMTREX INCORPORATED",
       "currency": "USD",
@@ -2773,6 +2803,36 @@
       "recordDate": "2026-12-17",
       "source": "Nasdaq Calendar",
       "symbol": "UTMD",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.02,
+      "companyName": "Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-05",
+      "exDate": "2027-01-04",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRK-2027-01-05",
+      "market": "US",
+      "paymentDate": "2027-01-05",
+      "recordDate": "2027-01-04",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRK",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.03,
+      "companyName": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-05",
+      "exDate": "2027-01-04",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRC-2027-01-05",
+      "market": "US",
+      "paymentDate": "2027-01-05",
+      "recordDate": "2027-01-04",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRC",
       "type": "dividend"
     },
     {
@@ -3196,6 +3256,51 @@
       "type": "dividend"
     },
     {
+      "amountPerShare": 0.02,
+      "companyName": "Heartland Express, Inc. Common Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-06",
+      "exDate": "2026-12-24",
+      "fiscalPeriod": null,
+      "id": "us-dividend-HTLD-2027-01-06",
+      "market": "US",
+      "paymentDate": "2027-01-06",
+      "recordDate": "2026-12-24",
+      "source": "Nasdaq Calendar",
+      "symbol": "HTLD",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.03,
+      "companyName": "Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-06",
+      "exDate": "2027-01-05",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRK-2027-01-06",
+      "market": "US",
+      "paymentDate": "2027-01-06",
+      "recordDate": "2027-01-05",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRK",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.03,
+      "companyName": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-06",
+      "exDate": "2027-01-05",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRC-2027-01-06",
+      "market": "US",
+      "paymentDate": "2027-01-06",
+      "recordDate": "2027-01-05",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRC",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": null,
       "companyName": "ACUITY INCORPORATED",
       "currency": "USD",
@@ -3343,6 +3448,36 @@
       "recordDate": "2026-12-31",
       "source": "Nasdaq Calendar",
       "symbol": "FSV",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.02,
+      "companyName": "Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-07",
+      "exDate": "2027-01-06",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRK-2027-01-07",
+      "market": "US",
+      "paymentDate": "2027-01-07",
+      "recordDate": "2027-01-06",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRK",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.04,
+      "companyName": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-07",
+      "exDate": "2027-01-06",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRC-2027-01-07",
+      "market": "US",
+      "paymentDate": "2027-01-07",
+      "recordDate": "2027-01-06",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRC",
       "type": "dividend"
     },
     {
@@ -3508,6 +3643,36 @@
       "recordDate": "2026-12-31",
       "source": "Nasdaq Calendar",
       "symbol": "STLD",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.02,
+      "companyName": "Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-08",
+      "exDate": "2027-01-07",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRK-2027-01-08",
+      "market": "US",
+      "paymentDate": "2027-01-08",
+      "recordDate": "2027-01-07",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRK",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.03,
+      "companyName": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-08",
+      "exDate": "2027-01-07",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRC-2027-01-08",
+      "market": "US",
+      "paymentDate": "2027-01-08",
+      "recordDate": "2027-01-07",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRC",
       "type": "dividend"
     },
     {
@@ -3886,6 +4051,36 @@
       "type": "dividend"
     },
     {
+      "amountPerShare": 0.02,
+      "companyName": "Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-12",
+      "exDate": "2027-01-11",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRK-2027-01-12",
+      "market": "US",
+      "paymentDate": "2027-01-12",
+      "recordDate": "2027-01-11",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRK",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.03,
+      "companyName": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-12",
+      "exDate": "2027-01-11",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRC-2027-01-12",
+      "market": "US",
+      "paymentDate": "2027-01-12",
+      "recordDate": "2027-01-11",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRC",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": null,
       "companyName": "BIOMERICA INCORPORATED",
       "currency": "USD",
@@ -4078,6 +4273,36 @@
       "recordDate": "2027-01-04",
       "source": "Nasdaq Calendar",
       "symbol": "HIFS",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.02,
+      "companyName": "Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-13",
+      "exDate": "2027-01-12",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRK-2027-01-13",
+      "market": "US",
+      "paymentDate": "2027-01-13",
+      "recordDate": "2027-01-12",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRK",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.04,
+      "companyName": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-13",
+      "exDate": "2027-01-12",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRC-2027-01-13",
+      "market": "US",
+      "paymentDate": "2027-01-13",
+      "recordDate": "2027-01-12",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRC",
       "type": "dividend"
     },
     {
@@ -4468,6 +4693,36 @@
       "recordDate": "2026-12-31",
       "source": "Nasdaq Calendar",
       "symbol": "VOXR",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.02,
+      "companyName": "Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-14",
+      "exDate": "2027-01-13",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRK-2027-01-14",
+      "market": "US",
+      "paymentDate": "2027-01-14",
+      "recordDate": "2027-01-13",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRK",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.03,
+      "companyName": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-14",
+      "exDate": "2027-01-13",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRC-2027-01-14",
+      "market": "US",
+      "paymentDate": "2027-01-14",
+      "recordDate": "2027-01-13",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRC",
       "type": "dividend"
     },
     {
@@ -5083,6 +5338,36 @@
       "recordDate": "2027-01-08",
       "source": "Nasdaq Calendar",
       "symbol": "TIGO",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.03,
+      "companyName": "Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-15",
+      "exDate": "2027-01-14",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRK-2027-01-15",
+      "market": "US",
+      "paymentDate": "2027-01-15",
+      "recordDate": "2027-01-14",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRK",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.03,
+      "companyName": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-15",
+      "exDate": "2027-01-14",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRC-2027-01-15",
+      "market": "US",
+      "paymentDate": "2027-01-15",
+      "recordDate": "2027-01-14",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRC",
       "type": "dividend"
     },
     {
@@ -6646,6 +6931,36 @@
       "type": "dividend"
     },
     {
+      "amountPerShare": 0.02,
+      "companyName": "Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-21",
+      "exDate": "2027-01-20",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRK-2027-01-21",
+      "market": "US",
+      "paymentDate": "2027-01-21",
+      "recordDate": "2027-01-20",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRK",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.03,
+      "companyName": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-21",
+      "exDate": "2027-01-20",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRC-2027-01-21",
+      "market": "US",
+      "paymentDate": "2027-01-21",
+      "recordDate": "2027-01-20",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRC",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": null,
       "companyName": "AMES NATIONAL CORPORATION",
       "currency": "USD",
@@ -6857,7 +7172,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "AGNC INVESTMENT CORP",
+      "companyName": "AGNC INVESTMENT CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -6872,7 +7187,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "AGILYSYS INC",
+      "companyName": "AGILYSYS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -6887,7 +7202,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ALEXANDRIA REAL ESTATE EQUITIES INC",
+      "companyName": "ALEXANDRIA REAL ESTATE EQUITIES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -6902,7 +7217,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "BAKER HUGHES CO - CLASS A",
+      "companyName": "BAKER HUGHES COMPANY",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -6932,7 +7247,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "BANK OF HAWAII CORP",
+      "companyName": "BANK OF HAWAII CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -6947,7 +7262,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "BROWN & BROWN INC",
+      "companyName": "BROWN & BROWN INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -6962,7 +7277,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "COMMERCIAL BANCGROUP INC",
+      "companyName": "COMMERCIAL BANCGROUP INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -6977,7 +7292,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CAPITAL BANCORP INC",
+      "companyName": "CAPITAL BANCORP INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -6992,7 +7307,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CHEMUNG FINANCIAL CORP",
+      "companyName": "CHEMUNG FINANCIAL CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7022,7 +7337,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CITIZENS COMMUNITY BANCORP INC MD",
+      "companyName": "CITIZENS COMMUNITY BANCORP INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7037,7 +7352,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "BIG TREE CLOUD HOLDINGS LTD - CLASS A",
+      "companyName": "BIG TREE CLOUD HOLDINGS LIMITED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7052,7 +7367,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "DYNEX CAPITAL INC",
+      "companyName": "DYNEX CAPITAL INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7067,7 +7382,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ENTERPRISE FINANCIAL SERVICES CORP",
+      "companyName": "ENTERPRISE FINANCIAL SERVICES CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7082,7 +7397,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "EAGLE FINANCIAL SERVICES INC",
+      "companyName": "EAGLE FINANCIAL SERVICES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7097,7 +7412,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "FIRST BANK (NJ)",
+      "companyName": "FIRST BANK",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7112,7 +7427,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "FIRST MERCHANTS CORP",
+      "companyName": "FIRST MERCHANTS CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7157,7 +7472,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "GERMAN AMERICAN BANCORP INC",
+      "companyName": "GERMAN AMERICAN BANCORP INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7172,7 +7487,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "GRACO INC",
+      "companyName": "GRACO INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7187,7 +7502,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "HOME BANCORP INC",
+      "companyName": "HOME BANCORP INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7202,7 +7517,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "HBT FINANCIAL INC",
+      "companyName": "HBT FINANCIAL INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7217,7 +7532,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "LAKELAND FINANCIAL CORP",
+      "companyName": "LAKELAND FINANCIAL CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7232,7 +7547,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "MAINSTREET BANCSHARES INC",
+      "companyName": "MAINSTREET BANCSHARES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7262,7 +7577,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "NBT BANCORP. INC",
+      "companyName": "NBT BANCORP INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7277,7 +7592,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "NUCOR CORP",
+      "companyName": "NUCOR CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7292,7 +7607,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "NORTHWEST BANCSHARES INC",
+      "companyName": "NORTHWEST BANCSHARES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7307,7 +7622,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "OSTIN TECHNOLOGY GROUP CO LTD - CLASS A",
+      "companyName": "OSTIN TECHNOLOGY GROUP COMPANY LIMITED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7322,7 +7637,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PEOPLES BANCORP OF NORTH CAROLINA INC",
+      "companyName": "PEOPLES BANCORP OF NORTH CAROLINA INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7337,7 +7652,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PARK NATIONAL CORP",
+      "companyName": "PARK NATIONAL CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7367,7 +7682,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "RYANAIR HOLDINGS PLC",
+      "companyName": "RYANAIR HOLDINGS PUBLIC LIMITED COMPANY",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7382,7 +7697,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "SANMINA CORP",
+      "companyName": "SANMINA CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7397,7 +7712,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "SOUTH PLAINS FINANCIAL INC",
+      "companyName": "SOUTH PLAINS FINANCIAL INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7412,7 +7727,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "STEEL DYNAMICS INC",
+      "companyName": "STEEL DYNAMICS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7427,7 +7742,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "TRIUMPH FINANCIAL INC",
+      "companyName": "TRIUMPH FINANCIAL INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7442,7 +7757,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "TIMBERLAND BANCORP INC",
+      "companyName": "TIMBERLAND BANCORP INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7457,7 +7772,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "WESTERN ALLIANCE BANCORP",
+      "companyName": "WESTERN ALLIANCE BANCORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7472,7 +7787,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "W.R. BERKLEY CORP",
+      "companyName": "W.R. BERKLEY CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7487,7 +7802,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "WSFS FINANCIAL CORP",
+      "companyName": "WSFS FINANCIAL CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-25",
       "exDate": null,
@@ -7528,6 +7843,36 @@
       "recordDate": "2027-01-11",
       "source": "Nasdaq Calendar",
       "symbol": "GROW",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.06,
+      "companyName": "Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-25",
+      "exDate": "2027-01-22",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRK-2027-01-25",
+      "market": "US",
+      "paymentDate": "2027-01-25",
+      "recordDate": "2027-01-22",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRK",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.1,
+      "companyName": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-25",
+      "exDate": "2027-01-22",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRC-2027-01-25",
+      "market": "US",
+      "paymentDate": "2027-01-25",
+      "recordDate": "2027-01-22",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRC",
       "type": "dividend"
     },
     {
@@ -11791,6 +12136,36 @@
       "type": "dividend"
     },
     {
+      "amountPerShare": 0.03,
+      "companyName": "Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-28",
+      "exDate": "2027-01-27",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRK-2027-01-28",
+      "market": "US",
+      "paymentDate": "2027-01-28",
+      "recordDate": "2027-01-27",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRK",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.03,
+      "companyName": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-28",
+      "exDate": "2027-01-27",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRC-2027-01-28",
+      "market": "US",
+      "paymentDate": "2027-01-28",
+      "recordDate": "2027-01-27",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRC",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": null,
       "companyName": "AUTOLIV INC",
       "currency": "USD",
@@ -12886,6 +13261,36 @@
       "type": "dividend"
     },
     {
+      "amountPerShare": 0.02,
+      "companyName": "Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-29",
+      "exDate": "2027-01-28",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRK-2027-01-29",
+      "market": "US",
+      "paymentDate": "2027-01-29",
+      "recordDate": "2027-01-28",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRK",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.03,
+      "companyName": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-01-29",
+      "exDate": "2027-01-28",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRC-2027-01-29",
+      "market": "US",
+      "paymentDate": "2027-01-29",
+      "recordDate": "2027-01-28",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRC",
+      "type": "dividend"
+    },
+    {
       "amountPerShare": null,
       "companyName": "APTIV PLC",
       "currency": "USD",
@@ -13573,6 +13978,36 @@
       "recordDate": "2027-01-15",
       "source": "Nasdaq Calendar",
       "symbol": "RGCO",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.06333333,
+      "companyName": "Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-02-01",
+      "exDate": "2027-01-29",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRK-2027-02-01",
+      "market": "US",
+      "paymentDate": "2027-02-01",
+      "recordDate": "2027-01-29",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRK",
+      "type": "dividend"
+    },
+    {
+      "amountPerShare": 0.1,
+      "companyName": "Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock",
+      "currency": "USD",
+      "eventDate": "2027-02-01",
+      "exDate": "2027-01-29",
+      "fiscalPeriod": null,
+      "id": "us-dividend-STRC-2027-02-01",
+      "market": "US",
+      "paymentDate": "2027-02-01",
+      "recordDate": "2027-01-29",
+      "source": "Nasdaq Calendar",
+      "symbol": "STRC",
       "type": "dividend"
     },
     {
@@ -30122,6 +30557,51 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "CKISF",
+      "currency": "USD",
+      "eventDate": "2027-03-17",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-CKISF-2027-03-17",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "CKISF",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "HEGIF",
+      "currency": "USD",
+      "eventDate": "2027-03-17",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-HEGIF-2027-03-17",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "HEGIF",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "SERA PROGNOSTICS INC CLASS A",
+      "currency": "USD",
+      "eventDate": "2027-03-17",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-SERA-2027-03-17",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "SERA",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "US Jobs Report (Nonfarm Payrolls)",
       "currency": null,
       "eventDate": "2027-04-02",
@@ -30421,5 +30901,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-17T03:51:09.524176+00:00"
+  "updated_at": "2026-12-17T12:07:00.145725+00:00"
 }
