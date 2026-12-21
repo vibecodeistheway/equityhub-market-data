@@ -4517,7 +4517,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "RBC CENTURA BANKS INC",
+      "companyName": "CENTRAL BANCOMPANY INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-26",
       "exDate": null,
@@ -8327,7 +8327,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "AUTOLIV INC",
+      "companyName": "AUTOLIV INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8342,7 +8342,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "AON PLC. - CLASS A",
+      "companyName": "AON PUBLIC LIMITED COMPANY",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8357,7 +8357,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "AIR PRODUCTS & CHEMICALS INC",
+      "companyName": "AIR PRODUCTS AND CHEMICALS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8372,7 +8372,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ARB IOT GROUP LTD",
+      "companyName": "ARB IOT GROUP LIMITED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8387,7 +8387,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ARCBEST CORP",
+      "companyName": "ARCBEST CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8402,7 +8402,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ALPHA TECHNOLOGY GROUP LTD",
+      "companyName": "ALPHA TECHNOLOGY GROUP LIMITED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8432,7 +8432,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "BROOKFIELD BUSINESS HOLDINGS CORP - CLASS A - CLASS A (SUB VOTING)",
+      "companyName": "BROOKFIELD BUSINESS CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8447,7 +8447,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "BCB BANCORP INC (NJ)",
+      "companyName": "BCB BANCORP INCORPORATED (NJ)",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8462,7 +8462,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "FRANKLIN TEMPLETON INC",
+      "companyName": "FRANKLIN TEMPLETON INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8477,7 +8477,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "BROOKFIELD RENEWABLE PARTNERS LP",
+      "companyName": "BROOKFIELD RENEWABLE PARTNERS L.P.",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8492,7 +8492,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "BROOKFIELD RENEWABLE CORPORATION (EXCHANGEABLE SHARES) - CLASS A",
+      "companyName": "BROOKFIELD RENEWABLE CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8507,7 +8507,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "BANCO SANTANDER CHILE SA",
+      "companyName": "BANCO SANTANDER CHILE",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8522,7 +8522,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CHURCH & DWIGHT CO. INC",
+      "companyName": "CHURCH & DWIGHT COMPANY INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8537,7 +8537,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CHARTER COMMUNICATIONS INC - CLASS A",
+      "companyName": "CHARTER COMMUNICATIONS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8548,21 +8548,6 @@
       "recordDate": null,
       "source": "Alpha Vantage",
       "symbol": "CHTR",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "CKOCF",
-      "currency": "USD",
-      "eventDate": "2027-01-29",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-CKOCF-2027-01-29",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "CKOCF",
       "type": "earnings"
     },
     {
@@ -8582,7 +8567,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CN ENERGY GROUP INC - CLASS A",
+      "companyName": "CN ENERGY GROUP INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8612,7 +8597,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CHOICEONE FINANCIAL SERVICES INC",
+      "companyName": "CHOICEONE FINANCIAL SERVICES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8627,7 +8612,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CHEVRON CORP",
+      "companyName": "CHEVRON CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8642,7 +8627,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "FIRST HAWAIIAN INC",
+      "companyName": "FIRST HAWAIIAN INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8657,7 +8642,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "NEW YORK COMMUNITY BANCORP INC",
+      "companyName": "FLAGSTAR BANK, N.A.",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8687,7 +8672,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "GENTEX CORP",
+      "companyName": "GENTEX CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8702,7 +8687,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "GRI BIO INC",
+      "companyName": "GRI BIO INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8717,7 +8702,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "HUADI INTERNATIONAL GROUP CO LTD",
+      "companyName": "HUADI INTERNATIONAL GROUP COMPANY LIMITED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8732,7 +8717,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "IES HOLDINGS INC",
+      "companyName": "IES HOLDINGS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8747,7 +8732,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "IMPERIAL OIL LTD",
+      "companyName": "IMPERIAL OIL LIMITED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8762,7 +8747,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "LYONDELLBASELL INDUSTRIES NV - CLASS A",
+      "companyName": "LYONDELLBASELL INDUSTRIES NV",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8777,7 +8762,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "METROCITY BANKSHARES INC",
+      "companyName": "METROCITY BANKSHARES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8792,7 +8777,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "MECHANICS BANK",
+      "companyName": "MECHANICS BANCORP",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8807,7 +8792,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "MOBILE HEALTH NETWORK SOLUTIONS - CLASS A",
+      "companyName": "MOBILE-HEALTH NETWORK SOLUTIONS",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8852,7 +8837,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "NOMURA HOLDINGS INC",
+      "companyName": "NOMURA HOLDINGS INCORPORATED ADR",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8867,7 +8852,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "OPPENHEIMER HOLDINGS INC - CLASS A",
+      "companyName": "OPPENHEIMER HOLDINGS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8882,7 +8867,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PEOPLES FINANCIAL SERVICES CORP",
+      "companyName": "PEOPLES FINANCIAL SERVICES CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8897,7 +8882,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "REPUBLIC BANCORP INC (KY) - CLASS A",
+      "companyName": "REPUBLIC BANCORP INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8912,7 +8897,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "REGENERON PHARMACEUTICALS INC",
+      "companyName": "REGENERON PHARMACEUTICALS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8927,7 +8912,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "RED RIVER BANCSHARES INC",
+      "companyName": "RED RIVER BANCSHARES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8942,7 +8927,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ORIGIN AGRITECH LTD",
+      "companyName": "ORIGIN AGRITECH LIMITED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8957,7 +8942,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "SUMITOMO MITSUI FINANCIAL GROUP INC",
+      "companyName": "SUMITOMO MITSUI FINANCIAL GROUP INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8972,7 +8957,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "SOFI TECHNOLOGIES INC",
+      "companyName": "SOFI TECHNOLOGIES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -8987,7 +8972,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "TOMPKINS FINANCIAL CORP",
+      "companyName": "TOMPKINS FINANCIAL CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -9002,7 +8987,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "LINKAGE GLOBAL INC",
+      "companyName": "LINKAGE GLOBAL INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -9017,7 +9002,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "VERIZON COMMUNICATIONS INC",
+      "companyName": "VERIZON COMMUNICATIONS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -9032,7 +9017,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "WISDOMTREE INC",
+      "companyName": "WISDOMTREE INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -9047,7 +9032,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "EXXON MOBIL CORP",
+      "companyName": "EXXONMOBIL HOLDINGS CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -22772,21 +22757,6 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "RTOBF",
-      "currency": "USD",
-      "eventDate": "2027-02-15",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-RTOBF-2027-02-15",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "RTOBF",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
       "companyName": "BCNAF",
       "currency": "USD",
       "eventDate": "2027-02-16",
@@ -23173,6 +23143,21 @@
       "recordDate": null,
       "source": "Alpha Vantage",
       "symbol": "CWST",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "FRFBF",
+      "currency": "USD",
+      "eventDate": "2027-02-18",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-FRFBF-2027-02-18",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "FRFBF",
       "type": "earnings"
     },
     {
@@ -23728,6 +23713,21 @@
       "recordDate": null,
       "source": "Alpha Vantage",
       "symbol": "SHLS",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "Food Empire",
+      "currency": "SGD",
+      "eventDate": "2027-02-24",
+      "exDate": null,
+      "fiscalPeriod": "FY",
+      "id": "sg-earnings-F03-2027-02-24",
+      "market": "SG",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "InvestingNote",
+      "symbol": "F03.SI",
       "type": "earnings"
     },
     {
@@ -24347,6 +24347,21 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "RTBBF",
+      "currency": "USD",
+      "eventDate": "2027-02-25",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-RTBBF-2027-02-25",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "RTBBF",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "RACKSPACE TECHNOLOGY INC",
       "currency": "USD",
       "eventDate": "2027-02-25",
@@ -24553,21 +24568,6 @@
       "recordDate": null,
       "source": "Alpha Vantage",
       "symbol": "PSORF",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "RTBBF",
-      "currency": "USD",
-      "eventDate": "2027-02-26",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-RTBBF-2027-02-26",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "RTBBF",
       "type": "earnings"
     },
     {
@@ -26461,5 +26461,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-21T03:17:35.468997+00:00"
+  "updated_at": "2026-12-21T14:04:41.929024+00:00"
 }
