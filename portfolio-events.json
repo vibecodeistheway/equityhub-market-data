@@ -25937,6 +25937,36 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "KRYPF",
+      "currency": "USD",
+      "eventDate": "2027-03-22",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-KRYPF-2027-03-22",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "KRYPF",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "KUNUF",
+      "currency": "USD",
+      "eventDate": "2027-03-22",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-KUNUF-2027-03-22",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "KUNUF",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "US Jobs Report (Nonfarm Payrolls)",
       "currency": null,
       "eventDate": "2027-04-02",
@@ -26236,5 +26266,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-22T05:02:02.526721+00:00"
+  "updated_at": "2026-12-22T13:27:33.708063+00:00"
 }
