@@ -32042,6 +32042,21 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "PAYSIGN INC",
+      "currency": "USD",
+      "eventDate": "2027-03-23",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-PAYS-2027-03-23",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "PAYS",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "US Jobs Report (Nonfarm Payrolls)",
       "currency": null,
       "eventDate": "2027-04-02",
@@ -32341,5 +32356,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-23T04:14:05.620551+00:00"
+  "updated_at": "2026-12-23T13:11:07.362007+00:00"
 }
