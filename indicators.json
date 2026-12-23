@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23T12:48:14+00:00",
+  "updated_at": "2026-12-23T22:21:31+00:00",
   "inflation_yoy": 3.68,
   "fear_greed": {
-    "score": 44.0285714285714,
-    "rating": "fear",
+    "score": 48.7428571428571,
+    "rating": "neutral",
     "previous_close": 44.1142857142857,
     "previous_1_week": 28.2,
     "previous_1_month": 14.8805860805861,
