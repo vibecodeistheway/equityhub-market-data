@@ -8642,7 +8642,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "APTIV PLC",
+      "companyName": "APTIV PUBLIC LIMITED COMPANY",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -8657,7 +8657,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ALLIANCE RESOURCE PARTNERS LP",
+      "companyName": "ALLIANCE RESOURCE PARTNERS, L.P.",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -8672,7 +8672,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ASHLAND INC",
+      "companyName": "ASHLAND INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -8702,7 +8702,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "COLUMBIA FINANCIAL INC",
+      "companyName": "COLUMBIA FINANCIAL INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -8717,7 +8717,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CAPITAL SOUTHWEST CORP",
+      "companyName": "CAPITAL SOUTHWEST CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -8732,22 +8732,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CYSNF",
-      "currency": "USD",
-      "eventDate": "2027-02-01",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-CYSNF-2027-02-01",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "CYSNF",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "WALT DISNEY CO (THE)",
+      "companyName": "WALT DISNEY COMPANY (THE)",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -8777,22 +8762,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "DSECF",
-      "currency": "USD",
-      "eventDate": "2027-02-01",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-DSECF-2027-02-01",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "DSECF",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "DAVITA INC",
+      "companyName": "DAVITA INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -8807,7 +8777,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "FATPIPE INC",
+      "companyName": "FATPIPE INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -8822,7 +8792,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "FLEXSTEEL INDUSTRIES INC",
+      "companyName": "FLEXSTEEL INDUSTRIES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -8852,7 +8822,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "GMEX ROBOTICS CORP CL A ORD",
+      "companyName": "GMEX ROBOTICS CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -8867,7 +8837,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "HESS MIDSTREAM LP - CLASS A",
+      "companyName": "HESS MIDSTREAM LIMITED PARTNERSHIP",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -8882,7 +8852,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "IDEXX LABORATORIES INC",
+      "companyName": "IDEXX LABORATORIES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -8897,7 +8867,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "JANUS LIVING INC - CLASS A-1",
+      "companyName": "JANUS LIVING INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -8912,22 +8882,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "JBARF",
-      "currency": "USD",
-      "eventDate": "2027-02-01",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-JBARF-2027-02-01",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "JBARF",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "KFORCE INC",
+      "companyName": "KFORCE INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -8942,22 +8897,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "KPDCF",
-      "currency": "USD",
-      "eventDate": "2027-02-01",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-KPDCF-2027-02-01",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "KPDCF",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "MIZUHO FINANCIAL GROUP INC",
+      "companyName": "MIZUHO FINANCIAL GROUP INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -8972,7 +8912,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "MGIC INVESTMENT CORP",
+      "companyName": "MGIC INVESTMENT CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -8987,7 +8927,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "NEW JERSEY RESOURCES CORPORATION",
+      "companyName": "NEWJERSEY RESOURCES CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -9002,7 +8942,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "NAPCO SECURITY TECHNOLOGIES INC",
+      "companyName": "NAPCO SECURITY TECHNOLOGIES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -9017,7 +8957,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "NXP SEMICONDUCTORS NV",
+      "companyName": "NXP SEMICONDUCTORS NAAMLOZE VENNOOTSCHAP",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -9032,7 +8972,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "OPTIMUMBANK HOLDINGS INC",
+      "companyName": "OPTIMUMBANK HOLDINGS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -9047,7 +8987,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PALANTIR TECHNOLOGIES INC - CLASS A",
+      "companyName": "PALANTIR TECHNOLOGIES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -9062,7 +9002,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PERSHING SQUARE INC.",
+      "companyName": "PERSHING SQUARE INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -9077,7 +9017,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "RAMBUS INC",
+      "companyName": "RAMBUS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -9092,7 +9032,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "REVVITY INC",
+      "companyName": "REVVITY INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -9107,7 +9047,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "SINDA LTD",
+      "companyName": "SINDA LIMITED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -9122,7 +9062,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "SIMON PROPERTY GROUP INC",
+      "companyName": "SIMON PROPERTY GROUP INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -9137,7 +9077,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "SEAPORT THERAPEUTICS INC",
+      "companyName": "SEAPORT THERAPEUTICS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -9152,7 +9092,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "TERADYNE INC",
+      "companyName": "TERADYNE INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -9167,7 +9107,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "TYSON FOODS INC - CLASS A",
+      "companyName": "TYSON FOODS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -9182,7 +9122,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "TWIST BIOSCIENCE CORP",
+      "companyName": "TWIST BIOSCIENCE CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -9197,7 +9137,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "UNITED STATES LIME & MINERALS INC",
+      "companyName": "UNITED STATES LIME & MINERALS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -9212,7 +9152,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "VIVOPOWER PLC.",
+      "companyName": "VIVOPOWER PUBLIC LIMITED COMPANY",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -9227,7 +9167,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "WOODWARD INC",
+      "companyName": "WOODWARD INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-01",
       "exDate": null,
@@ -33782,6 +33722,66 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "BTEAF",
+      "currency": "USD",
+      "eventDate": "2027-03-24",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-BTEAF-2027-03-24",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "BTEAF",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "COGQF",
+      "currency": "USD",
+      "eventDate": "2027-03-24",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-COGQF-2027-03-24",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "COGQF",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "KMRPF",
+      "currency": "USD",
+      "eventDate": "2027-03-24",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-KMRPF-2027-03-24",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "KMRPF",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "SFFFF",
+      "currency": "USD",
+      "eventDate": "2027-03-24",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-SFFFF-2027-03-24",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "SFFFF",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "US Jobs Report (Nonfarm Payrolls)",
       "currency": null,
       "eventDate": "2027-04-02",
@@ -34081,5 +34081,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-24T04:17:50.679657+00:00"
+  "updated_at": "2026-12-24T13:16:22.804653+00:00"
 }
