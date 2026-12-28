@@ -5042,6 +5042,21 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "Mapletree Ind Tr",
+      "currency": "SGD",
+      "eventDate": "2027-01-27",
+      "exDate": null,
+      "fiscalPeriod": "3Q",
+      "id": "sg-earnings-ME8U-2027-01-27",
+      "market": "SG",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "InvestingNote",
+      "symbol": "ME8U.SI",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "AUTOMATIC DATA PROCESSING INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-27",
@@ -18122,7 +18137,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "AERCAP HOLDINGS N.V.",
+      "companyName": "AERCAP HOLDINGS NAAMLOZE VENNOOTSCHAP",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18137,7 +18152,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "AUTONATION INC",
+      "companyName": "AUTONATION INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18152,7 +18167,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ASSET ENTITIES INC - CLASS B",
+      "companyName": "STRIVE INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18167,7 +18182,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "BANCO BRADESCO S.A.",
+      "companyName": "BANCO BRADESCO SA",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18182,7 +18197,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "BANCO BRADESCO S.A.",
+      "companyName": "BANCO BRADESCO SA",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18197,7 +18212,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "BIOGEN INC",
+      "companyName": "BIOGEN INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18212,7 +18227,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "BIOVIE INC - CLASS A",
+      "companyName": "BIOVIE INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18257,7 +18272,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CENTENE CORP",
+      "companyName": "CENTENE CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18272,7 +18287,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "GRAFTECH INTERNATIONAL LTD",
+      "companyName": "GRAFTECH INTERNATIONAL LIMITED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18287,7 +18302,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "E-HOME HOUSEHOLD SERVICE HOLDINGS LTD",
+      "companyName": "E-HOME HOUSEHOLD SERVICE HOLDINGS LIMITED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18302,22 +18317,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "EMSHF",
-      "currency": "USD",
-      "eventDate": "2027-02-05",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-EMSHF-2027-02-05",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "EMSHF",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "GENCOR INDUSTRIES INC",
+      "companyName": "GENCOR INDUSTRIES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18332,7 +18332,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "GRAHAM CORP",
+      "companyName": "GRAHAM CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18347,7 +18347,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "GORMAN-RUPP COMPANY",
+      "companyName": "GORMAN-RUPP COMPANY (THE)",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18362,7 +18362,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "IMMUNOVANT INC",
+      "companyName": "IMMUNOVANT INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18377,7 +18377,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ISPIRE TECHNOLOGY INC",
+      "companyName": "ISPIRE TECHNOLOGY INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18392,7 +18392,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "JOHNSON OUTDOORS INC - CLASS A",
+      "companyName": "JOHNSON OUTDOORS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18422,7 +18422,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "MARKETAXESS HOLDINGS INC",
+      "companyName": "MARKETAXESS HOLDINGS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18437,7 +18437,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "MSG RANGERS CORP - CLASS A",
+      "companyName": "MSG RANGERS CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18452,7 +18452,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "NIOCORP DEVELOPMENTS LTD",
+      "companyName": "NIOCORP DEVELOPMENTS LIMITED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18467,7 +18467,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "NVENT ELECTRIC PLC",
+      "companyName": "NVENT ELECTRIC PUBLIC LIMITED COMPANY",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18482,7 +18482,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "NEWELL BRANDS INC",
+      "companyName": "NEWELL BRANDS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18497,7 +18497,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PLAINS ALL AMERICAN PIPELINE LP",
+      "companyName": "PLAINS ALL AMERICAN PIPELINE, L.P.",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18512,7 +18512,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PLAINS GP HOLDINGS LP - CLASS A",
+      "companyName": "PLAINS GP HOLDINGS, L.P.",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18527,22 +18527,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PCRBF",
-      "currency": "USD",
-      "eventDate": "2027-02-05",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-PCRBF-2027-02-05",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "PCRBF",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "PIPER SANDLER CO`S",
+      "companyName": "PIPER SANDLER COMPANIES",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18557,7 +18542,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PHILIP MORRIS INTERNATIONAL INC",
+      "companyName": "PHILIP MORRIS INTERNATIONAL INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18572,7 +18557,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PROTO LABS INC",
+      "companyName": "PROTO LABS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18587,7 +18572,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PERELLA WEINBERG PARTNERS - CLASS A",
+      "companyName": "PERELLA WEINBERG PARTNERS",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18602,7 +18587,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ROIVANT SCIENCES LTD",
+      "companyName": "ROIVANT SCIENCES LIMITED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18617,7 +18602,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "RXO INC",
+      "companyName": "RXO INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18632,22 +18617,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "SFFYF",
-      "currency": "USD",
-      "eventDate": "2027-02-05",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-SFFYF-2027-02-05",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "SFFYF",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "TOYOTA MOTOR CORPORATION",
+      "companyName": "TOYOTA MOTOR CORPORATION LIMITED ORD",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18662,7 +18632,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "UNDER ARMOUR INC - CLASS C",
+      "companyName": "UNDER ARMOUR INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18677,7 +18647,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "UNDER ARMOUR INC - CLASS A",
+      "companyName": "UNDER ARMOUR INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18692,7 +18662,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "UBIQUITI INC",
+      "companyName": "UBIQUITI INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18707,7 +18677,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "VOGENX INC",
+      "companyName": "VOGENX INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18722,7 +18692,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "VIRTUS INVESTMENT PARTNERS INC",
+      "companyName": "VIRTUS INVESTMENT PARTNERS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -18737,7 +18707,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "WHITE MOUNTAINS INSURANCE GROUP LTD",
+      "companyName": "WHITE MOUNTAINS INSURANCE GROUP LIMITED",
       "currency": "USD",
       "eventDate": "2027-02-05",
       "exDate": null,
@@ -37756,5 +37726,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-28T04:04:01.883330+00:00"
+  "updated_at": "2026-12-28T15:21:14.951957+00:00"
 }
