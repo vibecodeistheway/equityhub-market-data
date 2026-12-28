@@ -1,36 +1,6 @@
 {
   "events": [
     {
-      "amountPerShare": 0.2,
-      "companyName": "ICBC CSOP FTSE CHN GOV BD ETF",
-      "currency": "SGD",
-      "eventDate": "2026-12-27",
-      "exDate": "2026-12-16",
-      "fiscalPeriod": null,
-      "id": "sgx-2320390",
-      "market": "SG",
-      "paymentDate": "2026-12-27",
-      "recordDate": "2026-12-17",
-      "source": "SGX Corporate Actions",
-      "symbol": "CYC.SI",
-      "type": "dividend"
-    },
-    {
-      "amountPerShare": 0.05,
-      "companyName": "MALAYSIA SMELTING CORP BHD",
-      "currency": "MYR",
-      "eventDate": "2026-12-27",
-      "exDate": "2026-12-10",
-      "fiscalPeriod": null,
-      "id": "sgx-2320477",
-      "market": "SG",
-      "paymentDate": "2026-12-27",
-      "recordDate": "2026-12-13",
-      "source": "SGX Corporate Actions",
-      "symbol": "1EG3.SI",
-      "type": "dividend"
-    },
-    {
       "amountPerShare": 0.0372,
       "companyName": "CHINA AVIATION OIL(S) CORP LTD",
       "currency": "SGD",
@@ -37786,5 +37756,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-27T22:01:18.669144+00:00"
+  "updated_at": "2026-12-28T04:04:01.883330+00:00"
 }
