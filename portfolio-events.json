@@ -4997,7 +4997,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "Mapletree Ind Tr",
+      "companyName": "Mapletree Industrial Trust",
       "currency": "SGD",
       "eventDate": "2027-01-27",
       "exDate": null,
@@ -5006,7 +5006,7 @@
       "market": "SG",
       "paymentDate": null,
       "recordDate": null,
-      "source": "InvestingNote",
+      "source": "Beansprout",
       "symbol": "ME8U.SI",
       "type": "earnings"
     },
@@ -6812,6 +6812,21 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "Mapletree PanAsia Com Tr",
+      "currency": "SGD",
+      "eventDate": "2027-01-28",
+      "exDate": null,
+      "fiscalPeriod": "3Q",
+      "id": "sg-earnings-N2IU-2027-01-28",
+      "market": "SG",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "InvestingNote",
+      "symbol": "N2IU.SI",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "ALCOA CORPORATION",
       "currency": "USD",
       "eventDate": "2027-01-28",
@@ -7918,6 +7933,21 @@
       "recordDate": null,
       "source": "Alpha Vantage",
       "symbol": "VLO",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "CDL HTrust",
+      "currency": "SGD",
+      "eventDate": "2027-01-29",
+      "exDate": null,
+      "fiscalPeriod": "FY",
+      "id": "sg-earnings-J85-2027-01-29",
+      "market": "SG",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "InvestingNote",
+      "symbol": "J85.SI",
       "type": "earnings"
     },
     {
@@ -20882,7 +20912,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "LIVEWIRE GROUP INC",
+      "companyName": "LVWR",
       "currency": "USD",
       "eventDate": "2027-02-09",
       "exDate": null,
@@ -27122,7 +27152,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CEMENTOS PACASMAYO S.A.A.",
+      "companyName": "CPAC",
       "currency": "USD",
       "eventDate": "2027-02-12",
       "exDate": null,
@@ -27452,7 +27482,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "OAKH",
+      "companyName": "OAK HILL BIO INC - CLASS A",
       "currency": "USD",
       "eventDate": "2027-02-12",
       "exDate": null,
@@ -27482,7 +27512,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "RESEARCH ALLIANCE CORP III - CLASS A",
+      "companyName": "",
       "currency": "USD",
       "eventDate": "2027-02-12",
       "exDate": null,
@@ -28187,7 +28217,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "NTAQ",
+      "companyName": "KRAKACQUISITION CORP",
       "currency": "USD",
       "eventDate": "2027-02-15",
       "exDate": null,
@@ -33917,7 +33947,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ROKU INC - CLASS A",
+      "companyName": "ROKU",
       "currency": "USD",
       "eventDate": "2027-02-18",
       "exDate": null,
@@ -36437,7 +36467,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "BOWMAN CONSULTING GROUP LTD",
+      "companyName": "BWMN",
       "currency": "USD",
       "eventDate": "2027-03-04",
       "exDate": null,
@@ -37712,6 +37742,96 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "ANNEXON INC",
+      "currency": "USD",
+      "eventDate": "2027-03-29",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-ANNX-2027-03-29",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "ANNX",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "AURA BIOSCIENCES INC",
+      "currency": "USD",
+      "eventDate": "2027-03-29",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-AURA-2027-03-29",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "AURA",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "BICARA THERAPEUTICS INC",
+      "currency": "USD",
+      "eventDate": "2027-03-29",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-BCAX-2027-03-29",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "BCAX",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "BKFCF",
+      "currency": "USD",
+      "eventDate": "2027-03-29",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-BKFCF-2027-03-29",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "BKFCF",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "PSGTF",
+      "currency": "USD",
+      "eventDate": "2027-03-29",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-PSGTF-2027-03-29",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "PSGTF",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "USA RARE EARTH INC - CLASS A",
+      "currency": "USD",
+      "eventDate": "2027-03-29",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-USAR-2027-03-29",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "USAR",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "US Jobs Report (Nonfarm Payrolls)",
       "currency": null,
       "eventDate": "2027-04-02",
@@ -38011,5 +38131,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-29T01:42:36.477022+00:00"
+  "updated_at": "2026-12-29T14:29:52.801914+00:00"
 }
