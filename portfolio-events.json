@@ -38792,6 +38792,81 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "GTWCF",
+      "currency": "USD",
+      "eventDate": "2027-03-30",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-GTWCF-2027-03-30",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "GTWCF",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "JEXYF",
+      "currency": "USD",
+      "eventDate": "2027-03-30",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-JEXYF-2027-03-30",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "JEXYF",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "KRRYF",
+      "currency": "USD",
+      "eventDate": "2027-03-30",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-KRRYF-2027-03-30",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "KRRYF",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "OXBRIDGE RE HOLDINGS LTD",
+      "currency": "USD",
+      "eventDate": "2027-03-30",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-OXBR-2027-03-30",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "OXBR",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
+      "companyName": "SZHIF",
+      "currency": "USD",
+      "eventDate": "2027-03-30",
+      "exDate": null,
+      "fiscalPeriod": null,
+      "id": "us-earnings-SZHIF-2027-03-30",
+      "market": "US",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "Alpha Vantage",
+      "symbol": "SZHIF",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "US Jobs Report (Nonfarm Payrolls)",
       "currency": null,
       "eventDate": "2027-04-02",
@@ -39091,5 +39166,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-30T04:19:39.438875+00:00"
+  "updated_at": "2026-12-30T13:40:20.390943+00:00"
 }
