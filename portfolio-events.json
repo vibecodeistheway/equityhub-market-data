@@ -1,36 +1,6 @@
 {
   "events": [
     {
-      "amountPerShare": 0.12,
-      "companyName": "ISHARES USD ASIA HY BOND ETF",
-      "currency": "USD",
-      "eventDate": "2026-12-29",
-      "exDate": "2026-11-30",
-      "fiscalPeriod": null,
-      "id": "sgx-2322997",
-      "market": "SG",
-      "paymentDate": "2026-12-29",
-      "recordDate": "2026-12-01",
-      "source": "SGX Corporate Actions",
-      "symbol": "2D83.SI",
-      "type": "dividend"
-    },
-    {
-      "amountPerShare": 0.13,
-      "companyName": "ISHARES USD ASIA BOND ETF",
-      "currency": "USD",
-      "eventDate": "2026-12-29",
-      "exDate": "2026-11-30",
-      "fiscalPeriod": null,
-      "id": "sgx-2322996",
-      "market": "SG",
-      "paymentDate": "2026-12-29",
-      "recordDate": "2026-12-01",
-      "source": "SGX Corporate Actions",
-      "symbol": "2D32.SI",
-      "type": "dividend"
-    },
-    {
       "amountPerShare": null,
       "companyName": "DOGNESS (INTERNATIONAL) CORPORATION",
       "currency": "USD",
@@ -6797,7 +6767,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "Mapletree PanAsia Com Tr",
+      "companyName": "Mapletree Pan Asia Commercial Trust",
       "currency": "SGD",
       "eventDate": "2027-01-28",
       "exDate": null,
@@ -6806,7 +6776,7 @@
       "market": "SG",
       "paymentDate": null,
       "recordDate": null,
-      "source": "InvestingNote",
+      "source": "Beansprout",
       "symbol": "N2IU.SI",
       "type": "earnings"
     },
@@ -7922,7 +7892,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CDL HTrust",
+      "companyName": "CDL Hospitality Trusts",
       "currency": "SGD",
       "eventDate": "2027-01-29",
       "exDate": null,
@@ -7931,7 +7901,7 @@
       "market": "SG",
       "paymentDate": null,
       "recordDate": null,
-      "source": "InvestingNote",
+      "source": "Beansprout",
       "symbol": "J85.SI",
       "type": "earnings"
     },
@@ -22007,7 +21977,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CRITEO S.A",
+      "companyName": "CRITEO HOLDINGS INC",
       "currency": "USD",
       "eventDate": "2027-02-10",
       "exDate": null,
@@ -27467,7 +27437,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "OAK HILL BIO INC - CLASS A",
+      "companyName": "OAK HILL BIO INC",
       "currency": "USD",
       "eventDate": "2027-02-12",
       "exDate": null,
@@ -39121,5 +39091,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-29T23:17:20.901843+00:00"
+  "updated_at": "2026-12-30T04:19:39.438875+00:00"
 }
