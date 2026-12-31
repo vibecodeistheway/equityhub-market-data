@@ -4907,6 +4907,21 @@
     },
     {
       "amountPerShare": null,
+      "companyName": "DigiCore Reit USD",
+      "currency": "SGD",
+      "eventDate": "2027-01-27",
+      "exDate": null,
+      "fiscalPeriod": "FY",
+      "id": "sg-earnings-DCRU-2027-01-27",
+      "market": "SG",
+      "paymentDate": null,
+      "recordDate": null,
+      "source": "InvestingNote",
+      "symbol": "DCRU.SI",
+      "type": "earnings"
+    },
+    {
+      "amountPerShare": null,
       "companyName": "AUTOMATIC DATA PROCESSING INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-01-27",
@@ -18677,7 +18692,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ARCH CAPITAL GROUP LTD",
+      "companyName": "ARCH CAPITAL GROUP LIMITED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18707,7 +18722,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "AERIES TECHNOLOGY INC - CLASS A",
+      "companyName": "AERIES TECHNOLOGY INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18722,7 +18737,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "POWERFLEET INC",
+      "companyName": "POWERFLEET INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18737,7 +18752,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ALEXANDER`S INC",
+      "companyName": "ALEXANDER'S INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18752,7 +18767,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "AMKOR TECHNOLOGY INC",
+      "companyName": "AMKOR TECHNOLOGY INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18767,7 +18782,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "AMAERO INC",
+      "companyName": "AMAERO INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18782,7 +18797,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "AMENTUM HOLDINGS INC",
+      "companyName": "AMENTUM HOLDINGS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18797,7 +18812,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "APOLLO GLOBAL MANAGEMENT INC",
+      "companyName": "APOLLO GLOBAL MANAGEMENT INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18812,7 +18827,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ARK RESTAURANTS CORP",
+      "companyName": "ARK RESTAURANTS CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18827,7 +18842,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ATTOVIA THERAPEUTICS INC",
+      "companyName": "ATTOVIA THERAPEUTICS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18842,22 +18857,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ANAVEX LIFE SCIENCES CORPORATION",
-      "currency": "USD",
-      "eventDate": "2027-02-08",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-AVXL-2027-02-08",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "AVXL",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "BECTON DICKINSON & COMPANY",
+      "companyName": "BECTON, DICKINSON AND COMPANY",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18872,7 +18872,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CONSENSUS CLOUD SOLUTIONS INC",
+      "companyName": "CONSENSUS CLOUD SOLUTIONS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18887,7 +18887,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CHEGG INC",
+      "companyName": "CHEGG INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18902,7 +18902,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CINCINNATI FINANCIAL CORP",
+      "companyName": "CINCINNATI FINANCIAL CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18917,7 +18917,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CLEVELAND-CLIFFS INC",
+      "companyName": "CLEVELAND-CLIFFS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18932,7 +18932,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "COLUMBUS MCKINNON CORP",
+      "companyName": "COLUMBUS MCKINNON CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18947,7 +18947,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CNA FINANCIAL CORP",
+      "companyName": "CNA FINANCIAL CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18962,7 +18962,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "COREBRIDGE FINANCIAL INC",
+      "companyName": "COREBRIDGE FINANCIAL INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18977,7 +18977,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CSQUARE INC",
+      "companyName": "CSQUARE INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -18992,7 +18992,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "CURBLINE PROPERTIES CORP",
+      "companyName": "CURBLINE PROPERTIES CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19022,7 +19022,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "DLH HOLDINGS CORP",
+      "companyName": "DLH HOLDINGS CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19037,7 +19037,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "DYNATRACE INC",
+      "companyName": "DYNATRACE INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19052,7 +19052,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ELMET GROUP CO. (THE)",
+      "companyName": "THE ELMET GROUP COMPANY",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19067,7 +19067,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ENANTA PHARMACEUTICALS INC",
+      "companyName": "ENANTA PHARMACEUTICALS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19082,7 +19082,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "EDGEWELL PERSONAL CARE COMPANY",
+      "companyName": "EDGEWELL PERSONAL CARE",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19097,7 +19097,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ENERGY SERVICES OF AMERICA CORP",
+      "companyName": "ENERGY SERVICES OF AMERICA CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19112,7 +19112,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "EDWARDS GROUP LTD FOREIGN",
+      "companyName": "EQV VENTURES ACQUISITION CORPORATION II",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19127,7 +19127,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "EVI INDUSTRIES INC",
+      "companyName": "EVI INDUSTRIES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19142,7 +19142,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "FRIEDMAN INDUSTRIES INC",
+      "companyName": "FRIEDMAN INDUSTRIES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19157,7 +19157,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "FREEDOM HOLDING CORP",
+      "companyName": "FREEDOM HOLDING CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19172,7 +19172,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "FERVO ENERGY CO. - CLASS A",
+      "companyName": "FERVO ENERGY COMPANY",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19187,7 +19187,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "GMR SOLUTIONS INC - CLASS A",
+      "companyName": "GMR SOLUTIONS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19202,7 +19202,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "GOODYEAR TIRE & RUBBER COMPANY",
+      "companyName": "THE GOODYEAR TIRE & RUBBER COMPANY",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19217,7 +19217,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "GORES HOLDINGS X INC - CLASS A",
+      "companyName": "GORES HOLDINGS X INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19232,7 +19232,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ZOOMINFO TECHNOLOGIES INC",
+      "companyName": "ZOOMINFO TECHNOLOGIES INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19247,7 +19247,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "HAIN CELESTIAL GROUP INC",
+      "companyName": "THE HAIN CELESTIAL GROUP INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19262,7 +19262,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ICHOR HOLDINGS LTD",
+      "companyName": "ICHOR HOLDINGS",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19277,7 +19277,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "JERASH HOLDINGS (US) INC",
+      "companyName": "JERASH HOLDINGS (US) INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19292,7 +19292,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "KYNDRYL HOLDINGS INC",
+      "companyName": "KYNDRYL HOLDINGS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19307,7 +19307,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "KILROY REALTY CORP",
+      "companyName": "KILROY REALTY CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19322,7 +19322,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "LOEWS CORP",
+      "companyName": "LOEWS CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19352,7 +19352,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "MEDPACE HOLDINGS INC",
+      "companyName": "MEDPACE HOLDINGS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19367,7 +19367,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "MONDAY.COM LTD",
+      "companyName": "MONDAY.COM LIMITED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19382,7 +19382,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "MOTORCAR PARTS OF AMERICA INC",
+      "companyName": "MOTORCAR PARTS OF AMERICA INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19397,7 +19397,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "MANITOWOC CO. INC",
+      "companyName": "MANITOWOC COMPANY INCORPORATED (THE)",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19412,7 +19412,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "NINE ENERGY SERVICE INC",
+      "companyName": "NINE ENERGY SERVICE INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19427,7 +19427,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "BANK OF N T BUTTERFIELD & SON LTD",
+      "companyName": "BANK OF N.T. BUTTERFIELD & SON LIMITED (THE)",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19442,7 +19442,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "ON SEMICONDUCTOR CORP",
+      "companyName": "ON SEMICONDUCTOR CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19472,7 +19472,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PROFICIENT AUTO LOGISTICS INC",
+      "companyName": "PROFICIENT AUTO LOGISTICS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19487,7 +19487,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PRINCIPAL FINANCIAL GROUP INC",
+      "companyName": "PRINCIPAL FINANCIAL GROUP INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19502,7 +19502,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PENNANTPARK FLOATING RATE CAPITAL LTD",
+      "companyName": "PENNANTPARK FLOATING RATE CAPITAL LIMITED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19517,7 +19517,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PHENIXFIN CORP",
+      "companyName": "PHENIXFIN CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19532,7 +19532,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PAGAYA TECHNOLOGIES LTD - CLASS A",
+      "companyName": "PAGAYA TECHNOLOGIES LIMITED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19562,7 +19562,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "AMMO INC",
+      "companyName": "OUTDOOR HOLDING COMPANY",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19577,7 +19577,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "PROSPECT CAPITAL CORP",
+      "companyName": "PROSPECT CAPITAL CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19592,7 +19592,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "RADIANT LOGISTICS INC",
+      "companyName": "RADIANT LOGISTICS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19607,7 +19607,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "SALLY BEAUTY HOLDINGS INC",
+      "companyName": "SALLY BEAUTY HOLDINGS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19622,7 +19622,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "SOHU.COM LTD",
+      "companyName": "SOHU.COM LIMITED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19637,7 +19637,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "SIMPSON MANUFACTURING CO. INC",
+      "companyName": "SIMPSON MANUFACTURING COMPANY INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19652,7 +19652,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "SILVERCORP METALS INC",
+      "companyName": "SILVERCORP METALS INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19667,7 +19667,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "UDR INC",
+      "companyName": "UDR INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19682,7 +19682,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "UPWORK INC",
+      "companyName": "UPWORK INCORPORATED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19697,7 +19697,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "UNITIL CORP",
+      "companyName": "UNITIL CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19712,7 +19712,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "UNIVERSAL CORP",
+      "companyName": "UNIVERSAL CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19742,7 +19742,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "WATERS CORP",
+      "companyName": "WATERS CORPORATION",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -19757,7 +19757,7 @@
     },
     {
       "amountPerShare": null,
-      "companyName": "JIN MEDICAL INTERNATIONAL LTD",
+      "companyName": "JIN MEDICAL INTERNATIONAL LIMITED",
       "currency": "USD",
       "eventDate": "2027-02-08",
       "exDate": null,
@@ -41071,5 +41071,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-31T04:27:28.348768+00:00"
+  "updated_at": "2026-12-31T13:58:33.769526+00:00"
 }
