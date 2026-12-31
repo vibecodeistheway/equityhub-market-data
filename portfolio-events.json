@@ -2,66 +2,6 @@
   "events": [
     {
       "amountPerShare": null,
-      "companyName": "DOGNESS (INTERNATIONAL) CORPORATION",
-      "currency": "USD",
-      "eventDate": "2026-12-30",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-DOGZ-2026-12-30",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "DOGZ",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "NORTH EUROPEAN OIL ROYALITY TRUST",
-      "currency": "USD",
-      "eventDate": "2026-12-30",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-NRT-2026-12-30",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "NRT",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "RECON TECHNOLOGY LIMITED",
-      "currency": "USD",
-      "eventDate": "2026-12-30",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-RCON-2026-12-30",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "RCON",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
-      "companyName": "TAYLOR DEVICES INCORPORATED",
-      "currency": "USD",
-      "eventDate": "2026-12-30",
-      "exDate": null,
-      "fiscalPeriod": null,
-      "id": "us-earnings-TAYD-2026-12-30",
-      "market": "US",
-      "paymentDate": null,
-      "recordDate": null,
-      "source": "Alpha Vantage",
-      "symbol": "TAYD",
-      "type": "earnings"
-    },
-    {
-      "amountPerShare": null,
       "companyName": "CEMTREX INC",
       "currency": "USD",
       "eventDate": "2027-01-04",
@@ -41131,5 +41071,5 @@
       "type": "macro"
     }
   ],
-  "updated_at": "2026-12-31T00:00:44.899619+00:00"
+  "updated_at": "2026-12-31T04:27:28.348768+00:00"
 }
